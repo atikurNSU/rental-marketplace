@@ -48,4 +48,6 @@ Owner: [atikurNSU](https://github.com/atikurNSU)
 
 The listings are sample data and there are no real payments.
 
-The original project used Java and MySQL. That original code is not in this repository.
+## License
+
+[MIT](LICENSE)

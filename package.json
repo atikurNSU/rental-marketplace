@@ -4,6 +4,7 @@
   "private": true,
   "description": "Rent or lend clothes and everyday items.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"
