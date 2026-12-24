@@ -1,0 +1,14 @@
+{
+  "name": "rental-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rent or lend clothes and everyday items.",
+  "author": "atikurNSU",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

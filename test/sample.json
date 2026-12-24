@@ -1,0 +1,138 @@
+{
+ "items": [
+  {
+   "id": "i0",
+   "art": "saree",
+   "name": "Red Jamdani saree",
+   "cat": "Clothing",
+   "area": "Dhanmondi",
+   "day": 600,
+   "dep": 3000,
+   "rate": 4.9,
+   "owner": "Farhana",
+   "text": "Worn twice, dry-cleaned after every rental. Matching blouse piece included."
+  },
+  {
+   "id": "i1",
+   "art": "camera",
+   "name": "Mirrorless camera kit",
+   "cat": "Electronics",
+   "area": "Banani",
+   "day": 1200,
+   "dep": 10000,
+   "rate": 4.8,
+   "owner": "Rezaul",
+   "text": "Body, 18-45 mm lens, two batteries and a 64 GB card."
+  },
+  {
+   "id": "i2",
+   "art": "panjabi",
+   "name": "Embroidered panjabi",
+   "cat": "Clothing",
+   "area": "Uttara",
+   "day": 350,
+   "dep": 1500,
+   "rate": 4.6,
+   "owner": "You",
+   "text": "Size L. Good for a holud or Eid visit."
+  },
+  {
+   "id": "i3",
+   "art": "tent",
+   "name": "Four-person tent",
+   "cat": "Outdoor",
+   "area": "Mirpur",
+   "day": 450,
+   "dep": 2500,
+   "rate": 4.7,
+   "owner": "Imran",
+   "text": "Waterproof, goes up in ten minutes. Ground sheet included."
+  },
+  {
+   "id": "i4",
+   "art": "suit",
+   "name": "Navy formal suit",
+   "cat": "Clothing",
+   "area": "Bashundhara",
+   "day": 700,
+   "dep": 3500,
+   "rate": 4.9,
+   "owner": "Tahsin",
+   "text": "Size 40 regular, for presentations and interviews."
+  },
+  {
+   "id": "i5",
+   "art": "projector",
+   "name": "Full HD projector",
+   "cat": "Electronics",
+   "area": "Farmgate",
+   "day": 800,
+   "dep": 5000,
+   "rate": 4.5,
+   "owner": "Mitu",
+   "text": "HDMI cable and a folding screen come with it."
+  },
+  {
+   "id": "i6",
+   "art": "bike",
+   "name": "City bicycle",
+   "cat": "Outdoor",
+   "area": "Bashundhara",
+   "day": 200,
+   "dep": 2000,
+   "rate": 4.4,
+   "owner": "Anik",
+   "text": "Seven gears, with helmet and lock."
+  },
+  {
+   "id": "i7",
+   "art": "guitar",
+   "name": "Acoustic guitar",
+   "cat": "Music",
+   "area": "Mohammadpur",
+   "day": 250,
+   "dep": 2000,
+   "rate": 4.8,
+   "owner": "Nadia",
+   "text": "New strings, with a padded bag and capo."
+  }
+ ],
+ "book": [
+  {
+   "id": "my22vjo8e00",
+   "item": "i0",
+   "who": "You",
+   "from": "2027-03-15",
+   "to": "2027-03-16",
+   "cost": 1200,
+   "state": "Confirmed"
+  },
+  {
+   "id": "k1",
+   "item": "i4",
+   "who": "You",
+   "from": "2026-12-28",
+   "to": "2026-12-29",
+   "cost": 1400,
+   "state": "Confirmed"
+  },
+  {
+   "id": "k2",
+   "item": "i2",
+   "who": "Sakib",
+   "from": "2026-12-30",
+   "to": "2026-12-31",
+   "cost": 700,
+   "state": "Requested"
+  },
+  {
+   "id": "k3",
+   "item": "i1",
+   "who": "Another renter",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "cost": 2400,
+   "state": "Confirmed"
+  }
+ ]
+}
